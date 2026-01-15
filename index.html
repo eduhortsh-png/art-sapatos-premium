@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Art Sapatos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonte premium -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* ================= HEADER ================= */
+    header {
+      height: 90px;
+      padding: 0 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0,0,0,0.9);
+      position: fixed;
+      width: 100%;
+      z-index: 100;
+      backdrop-filter: blur(6px);
+    }
+
+    .logo img {
+      height: 66px;
+      filter: invert(1);
+      transition: 0.3s;
+    }
+
+    nav a {
+      margin-left: 30px;
+      text-decoration: none;
+      color: #e0e0e0;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    /* ================= BANNER ================= */
+    .banner {
+      height: 100vh;
+      padding: 0 80px;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("https://i.ibb.co/Z1v01Hsg/37472d17-854c-48ba-bf87-c80f2d865823.png")
+        no-repeat;
+      background-size: contain;
+      background-position: right center;
+      background-color: #000;
+    }
+
+    .banner-content {
+      max-width: 480px;
+      animation: fadeUp 1.4s ease forwards;
+      opacity: 0;
+    }
+
+    .banner-content h1 {
+      font-size: 44px;
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+
+    .banner-content p {
+      color: #cfcfcf;
+      line-height: 1.7;
+      margin-bottom: 35px;
+    }
+
+    .banner-content button {
+      background: transparent;
+      border: 1px solid #fff;
+      color: #fff;
+      padding: 14px 34px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: 0.4s;
+    }
+
+    .banner-content button:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    /* ================= GRID PRODUTOS ================= */
+    .products {
+      padding: 120px 80px;
+    }
+
+    .products h2 {
+      font-size: 28px;
+      font-weight: 400;
+      margin-bottom: 60px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 40px;
+    }
+
+    .card {
+      background: #0f0f0f;
+      overflow: hidden;
+      transition: 0.4s;
+      animation: fadeUp 1s ease forwards;
+    }
+
+    .card img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      transition: 0.4s;
+    }
+
+    .card:hover img {
+      transform: scale(1.05);
+    }
+
+    .card-info {
+      padding: 20px;
+    }
+
+    .card-info h3 {
+      font-size: 14px;
+      font-weight: 400;
+      margin-bottom: 8px;
+    }
+
+    .card-info span {
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    /* ================= ANIMAÇÃO ================= */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ================= RESPONSIVO ================= */
+    @media (max-width: 1200px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 0 30px;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .banner {
+        padding: 120px 30px 60px;
+        background-position: center top;
+        background-size: contain;
+      }
+
+      .products {
+        padding: 80px 30px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <img src="https://i.ibb.co/mFGyLcHL/Gemini-Generated-Image-5wfl435wfl435wfl.png" alt="Art Sapatos">
+    </div>
+
+    <nav>
+      <a href="#">Masculino</a>
+      <a href="#">Feminino</a>
+      <a href="#">Coleções</a>
+      <a href="#">Novidades</a>
+      <a href="#">Contato</a>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <section class="banner">
+    <div class="banner-content">
+      <h1>Elegância que define presença</h1>
+      <p>
+        Calçados de alto padrão, design refinado e conforto absoluto.
+        Art Sapatos é estilo que permanece.
+      </p>
+      <button>Ver coleção</button>
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section class="products">
+    <h2>Destaques</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="https://img.irroba.com.br/fit-in/600x600/filters:format(webp):fill(transparent):quality(80)/artsaeii/catalog/1020.20210409173645.png" alt="">
+        <div class="card-info">
+          <h3>Sapato Masculino Italiano Em Couro Social Executivo - Preto - Aligator</h3>
+          <span>R$ 289,90</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://img.irroba.com.br/fit-in/600x600/filters:format(webp):fill(transparent):quality(80)/artsaeii/catalog/982-3.png" alt="">
+        <div class="card-info">
+          <h3>Sapato Masculino Italiano Couro Liso Dourado com Botões</h3>
+          <span>R$ 289,90</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://img.irroba.com.br/fit-in/600x600/filters:format(webp):fill(fff):quality(80)/artsaeii/catalog/whatsapp-image-2023-06-27-at-133908-1.jpeg" alt="">
+        <div class="card-info">
+          <h3>Sapato Masculino Italiano Em Couro Social Azul Croco</h3>
+          <span>R$ 289,90</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://img.irroba.com.br/fit-in/600x600/filters:format(webp):fill(fff):quality(80)/artsaeii/catalog/api/artsaeii_blingirr/059-1.jpg" alt="">
+        <div class="card-info">
+          <h3>Sapato Masculino Italiano Em Couro Branco com Vermelho</h3>
+          <span>R$ 289,90</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
